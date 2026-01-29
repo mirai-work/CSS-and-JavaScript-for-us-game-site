@@ -1,0 +1,327 @@
+<!-- wp:columns {"className":"grid-game shooting"} -->
+<div class="wp-block-columns grid-game shooting"><!-- wp:column {"width":"42.5%","className":"game-in"} -->
+<div class="wp-block-column game-in" style="flex-basis:42.5%"><!-- wp:html -->
+<div class="grid-new">
+  <div id="my-position">
+      <div id="player"></div>
+      <div class="player-graphic"></div>
+  </div>
+  <div id="wall-area"></div>
+  
+  <section class="inner">
+    <div class="row">
+      <div data-cell="0"></div>
+      <div data-cell="1"></div>
+      <div data-cell="2"></div>
+      <div data-cell="3"></div>
+      <div data-cell="4"></div>
+      <div data-cell="5"></div>
+      <div data-cell="6"></div>
+      <div data-cell="7"></div>
+      <div data-cell="8"></div>
+      <div data-cell="9"></div>
+    </div>
+    <div class="row">
+      <div data-cell="100"></div>
+      <div data-cell="101"></div>
+      <div data-cell="102"></div>
+      <div data-cell="103"></div>
+      <div data-cell="104"></div>
+      <div data-cell="105"></div>
+      <div data-cell="106"></div>
+      <div data-cell="107"></div>
+      <div data-cell="108"></div>
+      <div data-cell="109"></div>
+    </div>
+    <div class="row">
+      <div data-cell="200"></div>
+      <div data-cell="201"></div>
+      <div data-cell="202"></div>
+      <div data-cell="203"></div>
+      <div data-cell="204"></div>
+      <div data-cell="205"></div>
+      <div data-cell="206"></div>
+      <div data-cell="207"></div>
+      <div data-cell="208"></div>
+      <div data-cell="209"></div>
+    </div>
+    <div class="row">
+      <div data-cell="300"></div>
+      <div data-cell="301"></div>
+      <div data-cell="302"></div>
+      <div data-cell="303"></div>
+      <div data-cell="304"></div>
+      <div data-cell="305"></div>
+      <div data-cell="306"></div>
+      <div data-cell="307"></div>
+      <div data-cell="308"></div>
+      <div data-cell="309"></div>
+    </div>
+    <div class="row">
+      <div data-cell="400"></div>
+      <div data-cell="401"></div>
+      <div data-cell="402"></div>
+      <div data-cell="403"></div>
+      <div data-cell="404"></div>
+      <div data-cell="405"></div>
+      <div data-cell="406"></div>
+      <div data-cell="407"></div>
+      <div data-cell="408"></div>
+      <div data-cell="409"></div>
+    </div>
+    <div class="row">
+      <div data-cell="500"></div>
+      <div data-cell="501"></div>
+      <div data-cell="502"></div>
+      <div data-cell="503"></div>
+      <div data-cell="504"></div>
+      <div data-cell="505"></div>
+      <div data-cell="506"></div>
+      <div data-cell="507"></div>
+      <div data-cell="508"></div>
+      <div data-cell="509"></div>
+    </div>
+    <div class="row">
+      <div data-cell="600"></div>
+      <div data-cell="601"></div>
+      <div data-cell="602"></div>
+      <div data-cell="603"></div>
+      <div data-cell="604"></div>
+      <div data-cell="605"></div>
+      <div data-cell="606"></div>
+      <div data-cell="607"></div>
+      <div data-cell="608"></div>
+      <div data-cell="609"></div>
+    </div>
+    <div class="row">
+      <div data-cell="700"></div>
+      <div data-cell="701"></div>
+      <div data-cell="702"></div>
+      <div data-cell="703"></div>
+      <div data-cell="704"></div>
+      <div data-cell="705"></div>
+      <div data-cell="706"></div>
+      <div data-cell="707"></div>
+      <div data-cell="708"></div>
+      <div data-cell="709"></div>
+    </div>
+    <div class="row">
+      <div data-cell="800"></div>
+      <div data-cell="801"></div>
+      <div data-cell="802"></div>
+      <div data-cell="803"></div>
+      <div data-cell="804"></div>
+      <div data-cell="805"></div>
+      <div data-cell="806"></div>
+      <div data-cell="807"></div>
+      <div data-cell="808"></div>
+      <div data-cell="809"></div>
+    </div>
+    <div class="row">
+      <div data-cell="900"></div>
+      <div data-cell="901"></div>
+      <div data-cell="902"></div>
+      <div data-cell="903"></div>
+      <div data-cell="904"></div>
+      <div data-cell="905"></div>
+      <div data-cell="906"></div>
+      <div data-cell="907"></div>
+      <div data-cell="908"></div>
+      <div data-cell="909"></div>
+    </div>
+  </section>
+
+  <section id="shot-area"></section>
+  <section id="enemy-area"></section>
+
+  <div class="pursue-bullet">
+    <span class="hit"></span>
+    <span class="gap"></span>
+  </div>
+  <div class="head-bullet">
+    <span class="gap"></span>
+    <span class="hit"></span>
+  </div>
+
+  <section>
+    <div id="loading">
+      <p>NEXT LEVEL <span id="laps"></span>-<span id="stage"></span></p>
+      <p>press space or ←→ key</p>
+    </div>
+    <div class="result" id="win">
+      <p>YOU WIN!</p>
+    </div>
+    <div class="result" id="lose">
+      <p>YOU LOSE</p>
+      <p id="your-score">YORE SCORE IS <span>0</span></p>
+      <p id="new-record">NEW RECORD!!</p>
+    </div>
+  </section>
+
+  <section id="special-gacha">
+    <div class="gacha-result">
+      <video playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/12/8046df4582572c3012f2871dbf0ceaab.mp4" type="video/mp4">
+      </video>
+      <video playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/12/b99ad053b6f4d6547cadc150b459c7bb.mp4" type="video/mp4">
+      </video>
+      <video playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/12/ccac3d882ecc05572be5bdace0daf7d6.mp4" type="video/mp4">
+      </video>
+
+      <section class="refresh-btn-area">
+        [sc name="refresh-btn"][/sc]
+      </section>
+    </div>
+
+    <div class="opening">
+      <video id="opening" playsinline muted>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/11/9d6934d58f0cfeeb7dc6b92333c7ae18.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <section class="status-board">
+    <div class="score-board">
+      <div class="score-left">
+        <p>SCORE : </p>
+      </div>
+      <div class="score-right">
+        <p>0</p>
+      </div>
+    </div>
+    
+    <div id="heart-gage">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </section>
+</div>
+<!-- /wp:html --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"57.5%","className":"right"} -->
+<div class="wp-block-column right" style="flex-basis:57.5%"><!-- wp:columns {"isStackedOnMobile":false,"className":"keys"} -->
+<div class="wp-block-columns is-not-stacked-on-mobile keys"><!-- wp:column {"className":"left"} -->
+<div class="wp-block-column left"></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"right"} -->
+<div class="wp-block-column right"></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:paragraph {"className":"gage-name"} -->
+<p class="gage-name"><strong><em>Power Gage</em></strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div id="attack-gage">
+  <span style="width:100%;"></span>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p>HIGH-SCORE (PC) : <span id="high-score-p">0</span></p>
+<p>HIGH-SCORE (モバイル) : <span id="high-score-m">0</span></p>
+<!-- /wp:html --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"className":"rule-book"} -->
+<div class="wp-block-columns rule-book"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"textAlign":"center"} -->
+<h2 class="wp-block-heading has-text-align-center">遊び方</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"className":"for-mobile"} -->
+<div class="wp-block-columns for-mobile"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　操作</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ 方向ボタンをタップするとスタートします。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 縦画面の状態でプレイして下さい。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 弾は自動発射されます。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 方向ボタンでUFOの弾を避けてください。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　ルール</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ UFOに弾を３回当てると破壊でき、画面上のUFOを全滅させると１面クリアです。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ １ステージ（４面）毎にレベルが上がり、徐々に自機と敵機の弾速度が上がります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ ライフは３個で、１ステージクリアすると全回復します。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"className":"for-pc"} -->
+<div class="wp-block-columns for-pc"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　操作</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ スペースキーまたは方向キーを押すとスタートします。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ フルスクリーンでプレイして下さい。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 弾はスペースキーで発射し、方向キーで敵の弾を避けてください。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　ルール</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ パワーゲージが満タンの状態で敵機に命中させると100ダメージを与えます。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ UFOは300ダメージで破壊でき、画面上のUFOを全滅させると１面クリアです。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ １ステージ（４面）毎にレベルが上がり、徐々に自機と敵機の弾速度が上がります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ ライフは３個で、１ステージクリアすると全回復します。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->

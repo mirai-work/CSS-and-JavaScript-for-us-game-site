@@ -1,0 +1,206 @@
+<!-- wp:columns {"className":"lights-out"} -->
+<div class="wp-block-columns lights-out"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:html -->
+<form style="margin-top:30px;">
+    <fieldset>
+        <div>
+          <input type="radio" name="options" value="3" checked>
+          <label>最短6手（初心者）</label>
+        </div>
+      
+        <div>
+            <input type="radio" name="options" value="4">
+            <label>最短8手（経験者）</label>
+        </div>
+    
+        <div>
+            <input type="radio" name="options" value="5">
+            <label>最短10手（上級者）</label>
+        </div>
+    </fieldset>
+</form>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">※ パズルはランダムで生成されます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:shortcoder/shortcoder -->
+[sc name="refresh-btn-2" ][/sc]
+<!-- /wp:shortcoder/shortcoder -->
+
+<!-- wp:columns {"className":"btns"} -->
+<div class="wp-block-columns btns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:html -->
+<div class="button-area">
+<span id="start-btn" class="jaja-btn btn--red btn--radius btn--cubic" target="blank" rel="noopener">スタート<i class="fas fa-angle-right fa-position-right"></i></span>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="button-area">
+<span id="reset-btn" class="jaja-btn btn--radius btn--cubic" target="blank" rel="noopener">リセット<i class="fas fa-angle-right fa-position-right"></i></span>
+</div>
+<!-- /wp:html --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:html -->
+<div class="gacha-screen">
+  <div class="gacha-result">
+      <video id="video-1" playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/11/2b7a66e9924bbcf37a812417c2478a4f.mp4" type="video/mp4">
+      </video>
+      <video id="video-2" playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/11/7281a6b0dc9abddedfe771c333609e65.mp4" type="video/mp4">
+      </video>
+      <video id="video-3" playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/11/c2023d9fbd1429c28b51bd909eb73498.mp4" type="video/mp4">
+      </video>
+  </div>
+  
+  <div class="opening">
+      <video id="opening" playsinline muted>
+          <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/11/9d6934d58f0cfeeb7dc6b92333c7ae18.mp4" type="video/mp4">
+      </video>
+  </div>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="boad">
+    <div class="d-0"></div>
+    <div class="d-1"></div>
+    <div class="d-2"></div>
+    <div class="d-3"></div>
+    <div class="d-4"></div>
+    <div class="d-5"></div>
+    <div class="d-6"></div>
+    <div class="d-7"></div>
+    <div class="d-8"></div>
+    <div class="d-9"></div>
+    <div class="d-10"></div>
+    <div class="d-11"></div>
+    <div class="d-12"></div>
+    <div class="d-13"></div>
+    <div class="d-14"></div>
+    <div class="d-15"></div>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="message">
+<p id="clear-judge">クリア！</p>
+<p><span id="count-number">0</span>手かかりました</p>
+</div>
+<!-- /wp:html --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"className":"rule-book"} -->
+<div class="wp-block-columns rule-book"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"textAlign":"center"} -->
+<h2 class="wp-block-heading has-text-align-center">遊び方</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"textAlign":"center","level":3} -->
+<h3 class="wp-block-heading has-text-align-center">次々と点灯する『赤＆緑ランプ』をすべて抹消せよ！</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>　【目標】：問題クリアで、「みらいワーク」オリジナルガチャが発動！<br>　レア度に応じた3種類のミライちゃんステッカーが出ます。<br>　君は『伝説のアルティメットミライちゃん』をGetできるか⁈</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer {"height":"50px"} -->
+<div style="height:50px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:columns {"className":"for-mobile"} -->
+<div class="wp-block-columns for-mobile"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　操作</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ 手数を選んで『スタート』をタップすると、ランダムに出題されます。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 手数は最短手数の目安で、手数が多いほど難易度が高くなります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ マス目をタップすると、そのマス目＆上下左右のマス目のランプが変わります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ ランプは消→赤→緑→消を繰り返します。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　ルール</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ ランプの色（赤・緑）を全て消すとクリアです。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 途中で『リセット』をタップすると、問題をリセットできます。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 別の手数でゲームを始めたい場合は、『ニューゲーム』をタップします。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"className":"for-pc"} -->
+<div class="wp-block-columns for-pc"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　操作</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ 手数を選んで『スタート』をクリックすると、ランダムに出題されます。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 手数は最短手数の目安で、手数が多いほど難易度が高くなります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ マス目をクリックすると、そのマス目＆上下左右のマス目のランプが変わります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ ランプは消→赤→緑→消を繰り返します。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　ルール</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ ランプの色（赤・緑）を全て消すとクリアです。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 途中で『リセット』をクリックすると、問題をリセットできます。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 別の手数でゲームを始めたい場合は、『ニューゲーム』をクリックします。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->

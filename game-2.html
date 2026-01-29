@@ -1,0 +1,285 @@
+<!-- wp:heading {"textAlign":"center","level":1,"className":"geld-title"} -->
+<h1 class="wp-block-heading has-text-align-center geld-title"><em>GELD GEPARD</em> ver.1</h1>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"className":"grid-game shooting same-magnification meteo-bastard"} -->
+<div class="wp-block-columns grid-game shooting same-magnification meteo-bastard"><!-- wp:column {"width":"42.5%","className":"game-in"} -->
+<div class="wp-block-column game-in" style="flex-basis:42.5%"><!-- wp:html -->
+<div class="grid-new shooting-2">
+  <section id="enemy-area"></section>
+  
+  <section id="curtain" class="graphic-selecta">
+    <div class="select">
+      <p style="text-align: center;">グラフィック選択</p>
+    </div>
+    
+    <div class="graphic-select-in">
+      <div class="select-left selected"></div>
+      <div class="select-right"></div>
+    </div>
+  </section>
+
+  <section id="lose-result">
+    <div><p style="color: #0000ff;">GAME OVER</p></div>
+    <div class="new-score"><p>NEW SCORE!!</p></div>
+    <div><p>YOURE SCORE IS <span class="point"></span></p></div>
+  </section>
+
+  <section id="win-result">
+    <div><p>YOU WIN!!</p></div>
+    <div class="new-score"><p>NEW SCORE!!</p></div>
+    <div><p>YOURE SCORE IS <span class="point"></span></p></div>
+    <div><p>最後までプレイ頂き、<br>誠に有難うございました。</p></div>
+  </section>
+
+  <section id="level">
+    <p>LEVEL - <span class="level-now">1</span></p>
+  </section>
+
+  <section id="loading">
+    <p>Now loading...</p>
+  </section>
+
+  <section id="player-area"></section>
+  <div class="player-set">
+    <div class="character" id="player">
+      <span class="muzzle"></span>
+      <span class="heart"></span>
+    </div>
+    <div class="graphic"></div>
+  </div>
+
+  <section id="shoot-area">
+    <div class="red-bullet"></div>
+    <div class="red-bullet-in">
+      <div class="hit-box"></div>
+    </div>
+    
+    <div class="yellow-bullet"></div>
+    <div class="yellow-bullet-in">
+      <div class="hit-box"></div>
+    </div>
+  </section>
+
+  <section id="stage-area">
+    <div class="meteorite">
+      <div class="children-container">
+        <div class="meteo-child"></div>
+        <div class="meteo-child"></div>
+        <div class="meteo-child"></div>
+        <div class="meteo-child"></div>
+        
+        <div class="meteo-child"></div>
+        <div class="meteo-child"></div>
+        <div class="meteo-child"></div>
+        <div class="meteo-child"></div>
+      </div>
+    </div>
+
+    <div class="coin"></div>
+    <div class="ufo"></div>
+  </section>
+
+  <section class="status-board">
+    <div class="score-board">
+      <div class="score-left">
+        <p>SCORE : </p>
+      </div>
+      <div class="score-right">
+        <p>0</p>
+      </div>
+    </div>
+
+    <div id="heart-gage">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </section>
+
+  <section id="special-gacha">
+    <div class="gacha-result">
+      <video playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/12/8046df4582572c3012f2871dbf0ceaab.mp4" type="video/mp4">
+      </video>
+      <video playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/12/b99ad053b6f4d6547cadc150b459c7bb.mp4" type="video/mp4">
+      </video>
+      <video playsinline>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/12/ccac3d882ecc05572be5bdace0daf7d6.mp4" type="video/mp4">
+      </video>
+
+      <section class="refresh-btn-area">
+        [sc name="refresh-btn"][/sc]
+      </section>
+    </div>
+
+    <div class="opening">
+      <video id="opening" playsinline muted>
+        <source src="https://test.akitabizu.com/game/wp-content/uploads/2024/11/9d6934d58f0cfeeb7dc6b92333c7ae18.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+</div>
+<!-- /wp:html --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"57.5%","className":"right"} -->
+<div class="wp-block-column right" style="flex-basis:57.5%"><!-- wp:html -->
+<section class="mobile">
+  <div id="direction-key">
+    <div id="circle-in"></div>
+  </div>
+  <!--<p class="debug">x : <span class="x">0</span>, y : <span class="y">0</span></p>-->
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p style="display:none;">SCORE : <span id="score-count">0</span></p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p>HIGH-SCORE (PC) : <span id="high-score-p">0</span></p>
+<p>HIGH-SCORE (モバイル) : <span id="high-score-m">0</span></p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<select name="mode-select" class="mode-select"  style="display:none;">
+  <option>バブル</option>
+  <option>ムーン</option>
+</select>
+<!-- /wp:html --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"className":"rule-book"} -->
+<div class="wp-block-columns rule-book"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"textAlign":"center"} -->
+<h2 class="wp-block-heading has-text-align-center">遊び方</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"className":"for-mobile"} -->
+<div class="wp-block-columns for-mobile"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　操作</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ 縦画面の状態でプレイして下さい。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 「Now Loading」表示が終了後、バブルorムーンを選択します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 円型操作キーをタップするとスタートします。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 弾は自動発射され、円型操作キーで敵(バブルまたはムーン)を避けてください。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 円型操作キーは常にタッチしながら任意の方向にスライドしてください。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　ルール</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ 全15 LEVELあります。後半にステージほど短い間隔でLEVELが上がります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ ライフは３個で、回復はしません。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 敵(バブルまたはムーン)に一定数弾を当てると６方向に爆散します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 爆散した敵を撃つとアイテムが出現します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item {"className":"in-item"} -->
+<li class="in-item">・ <span class="coin"></span>を取ると５点獲得します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item {"className":"in-item"} -->
+<li class="in-item">・ 取らないとスコアは０点のままです。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item {"className":"in-item"} -->
+<li class="in-item">・ <span class="power"></span>を取ると、15秒間パワーアップします。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"className":"for-pc"} -->
+<div class="wp-block-columns for-pc"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　操作</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ フルスクリーンでプレイして下さい。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 「Now Loading」表示が終了後、バブルorムーンを選択します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 自機の辺りをクリックしてスタートして下さい。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 弾は自動発射され、マウス操作で敵(バブルまたはムーン)を避けてください。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">　ルール</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>■ 全15 LEVELあります。後半にステージほど短い間隔でLEVELが上がります。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ ライフは３個で、回復はしません。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 敵(バブルまたはムーン)に一定数弾を当てると６方向に爆散します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>■ 爆散した敵を撃つとアイテムが出現します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item {"className":"in-item"} -->
+<li class="in-item">・ <span class="coin"></span>を取ると５点獲得します。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>・ 取らないとスコアは０点のままです。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item {"className":"in-item"} -->
+<li class="in-item">・ <span class="power"></span>を取ると、15秒間パワーアップします。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
